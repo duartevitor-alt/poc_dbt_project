@@ -1,0 +1,12 @@
+SELECT
+    1 AS ID
+,   'VITOR' AS NAME
+,   'vitor@email.com' AS EMAIL
+,   '1234567890' AS PHONE_NUMBER
+,   '123 Main St' AS ADDRESS
+,   'New York' AS CITY
+,   'NY' AS STATE
+,   '10001' AS ZIP_CODE
+,   'USA' AS COUNTRY
+,   '2022-01-01' AS CREATED_AT
+,   '2022-01-01' AS UPDATED_AT
